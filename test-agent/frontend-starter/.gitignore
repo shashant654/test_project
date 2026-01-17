@@ -1,0 +1,81 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*.local
+
+# Build output
+build/
+dist/
+out/
+.next/
+.cache/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.eclipse
+.classpath
+.project
+*.iml
+*.iws
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Cache directories
+.eslintcache
+.stylelintcache
+tsconfig.tsbuildinfo
+
+# Runtime
+.pnp
+.pnp.js
+
+# Sensitive data
+*.key
+*.pem
+secret*
+private*
+credentials*
+
+# Webpack
+.webpack/
+
+# Misc
+.DS_Store
+.tern-port
+.awcache
+*.pem

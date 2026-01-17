@@ -1,0 +1,156 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode-upload
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.eclipse
+.classpath
+.project
+.c9/
+*.iml
+*.iws
+*.ipr
+
+# Build & Output directories
+dist/
+build/
+*.tsbuildinfo
+.next/
+out/
+
+# Frontend build outputs
+frontend-starter/build/
+frontend-starter/dist/
+
+# Backend build outputs
+backend-starter/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+npm-err.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/
+mongo-data/
+qdrant-data/
+
+# Test coverage
+coverage/
+.nyc_output/
+junit.xml
+test-results/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Cache directories
+.cache/
+.eslintcache
+.stylelintcache
+tsconfig.tsbuildinfo
+
+# MacOS
+.AppleDouble
+.AppleDB
+._*
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Package managers
+.pnp
+.pnp.js
+
+# Production
+dist/
+build/
+
+# Misc
+*.pem
+.awcache
+.tern-port
+
+# Local environment overrides
+.env.local
+.env.*.local
+
+# Generated files
+TIMESTAMP
+.DS_Store
+
+# ChatGPT/AI generated temp files
+*.codex
+*.copilot
+
+# Sensitive data
+*.key
+*.pem
+secret*
+private*
+
+# CI/CD
+.github/workflows/secrets/
+
+# Azure files (if using Azure deployment)
+azure-credentials.json
+.azure/
+
+# Backup files
+*.backup
+*.bak
+*.swp
+*.swo
+*~
+
+# Node version
+.nvmrc
+.node-version
+
+# Distribution files
+lib/
+es/
+cjs/
+umd/
